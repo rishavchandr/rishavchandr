@@ -12,12 +12,12 @@ I'm a software engineer at **Zarle Infotech** in Noida. Most of my day goes into
 
 **Zarle Infotech** · Software Engineer · Jun 2026 – now
 
-I work on a dating app that's live on Google Play and the App Store, and on a blood donation app.
+I build and scale consumer mobile apps that are live on Google Play and the App Store.
 
-- Reworked 100+ Firestore queries in the blood donation app so it kept up while users grew 30–40%.
-- Took the dating app's Socket.IO chat past a single server with the Redis adapter, and wrote a Redis Streams queue that batches message writes to MongoDB.
+- Reworked 100+ Firestore queries in a React Native app so it kept up while users grew 30–40%.
+- Took a Socket.IO chat past a single server with the Redis adapter, and wrote a Redis Streams queue that batches message writes to MongoDB.
 - Rebuilt push and in-app notifications on BullMQ. Failed pushes retry with backoff, and a burst of messages arrives as one alert instead of one per message.
-- Built the Next.js admin panel from its first commit. It has 25+ sections now.
+- Built a Next.js admin panel from its first commit. It has 25+ sections now.
 
 **EaseLearn AI** · Software Engineer Intern · Nov 2025 – Jan 2026<br/>
 React Native screens and chat for a learning app, plus its Android and iOS builds.
